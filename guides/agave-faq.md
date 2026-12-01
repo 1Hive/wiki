@@ -61,7 +61,7 @@ At the moment, the 3 largest pairs for $AGVE: [AGVE-WETH](https://info.honeyswap
 You can provide liquidity by clicking [here](https://app.honeyswap.org/#/pool) → Add Liquidity → Select which pair you want to provide liquidity for.
 
 **Is there a bug bounty program?**\
-Not yet, but it could be closely modeled after the [1hive bug bounty](../developers/security/#bug-bounty)
+This historical FAQ did not identify an Agave bounty. The former [1Hive bug bounty](../developers/security/#bug-bounty) is now retired.
 
 **How do I follow Agave’s upcoming announcements?**\
 There are several ways to be in touch with the Agave’s community:\

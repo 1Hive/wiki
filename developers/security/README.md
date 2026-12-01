@@ -2,16 +2,10 @@
 
 ## Bug Bounty
 
-1Hive has an ongoing Bug Bounty program where community members can report any bugs or vulnerabilities they discover in smart contracts for a reward of up to **$20,000**. Find more information on the bounty criteria and application process on the Bug Bounty page.
+The former 1Hive smart contract bug bounty program is retired and is not accepting new bounty submissions. Its [former terms](bug-bounty.md) and [swarm page](../../community/swarms/bug-bounty.md) are historical.
 
-See the official [Bug Bounty Program](bug-bounty.md) and the [Bug Bounty Swarm](../../community/swarms/bug-bounty.md) for more details.
+For the Honey Protocol source repository, follow its [private vulnerability reporting instructions](https://github.com/1hive-llc/honey-protocol/blob/main/SECURITY.md). That policy applies to that repository; it does not create a bounty or support commitment for other projects.
 
 ## Security Audits
 
-Currently 1Hive does not audit it's code, see this post regarding this:
-
-{% embed url="https://forum.1hive.org/t/a-note-on-1hive-contract-audits/975" %}
-
-However, we did have an audit for Dandelion. ConsenSys Diligence conducted a security audit of 1Hive’s Dandelion org template and supporting apps. Dandelion orgs are a DAO template that function similarly to MolochDAO, and are comprised of a suite of modular Aragon apps that can be used in any Aragon DAO.
-
-{% embed url="https://consensys.net/diligence/audits/2019/12/dandelion-organizations/" %}
+[ConsenSys Diligence audited the historical Dandelion template and supporting apps](https://consensys.net/diligence/audits/2019/12/dandelion-organizations/). That audit is not an assessment of other 1Hive projects or current deployments.

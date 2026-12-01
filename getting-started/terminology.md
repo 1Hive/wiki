@@ -50,4 +50,4 @@ Anyone who has an interest in a particular area of the 1Hive ecosystem is encour
 
 [🌜**Luna**](../community/swarms/luna.md) - A swarm that is focused on modeling and simulation of economic principles to help inform concepts and configuration for various applications within the 1Hive ecosystem.
 
-[🐛**Bug Bounty**](../community/swarms/bug-bounty.md) - A swarm that manages funds available for the 1Hive Contract Bug Bounty program. It is responsible for interpreting and responding to uncovered exploits.
+[🐛**Bug Bounty**](../community/swarms/bug-bounty.md) - The former 1Hive smart contract bounty program. It is no longer active.
