@@ -1,3 +1,9 @@
+# 1Hive wiki archive
+
+This is the historical 1Hive wiki. See [1hive.org/wiki](https://1hive.org/wiki) for maintained community docs and [1hive.org/security](https://1hive.org/security) for private reporting and the retired bounty notice. The [Community Covenant snapshot](archive/1Hive-Community-Covenant-QmfWppq.md) preserves the exact bytes referenced by the legacy Gnosis Agreement.
+
+---
+
 ---
 description: Honey is money, for everybody.
 ---
